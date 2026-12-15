@@ -1,0 +1,5 @@
+{
+  "podium": "Skylark classification podium. RULE podium GUN. Rank all recorded finishers by milliseconds from the common signal. A missing start crossing is allowed. Equal times share place. The next place skips all tied runners. This rule belongs only to this fictional meet.",
+  "pace": "Skylark classification pace. RULE pace NET. Rank finishers by finish minus individual start crossing in milliseconds. Hold any finisher missing the start crossing for review. Equal times share place. Skip the occupied places. This rule belongs only to this fictional meet.",
+  "clocks": "Skylark timing sheet. Both timestamps are nonnegative integer milliseconds after one signal. Zero is a measured crossing. A null start is unmeasured. A null finish has no placing. Keep bibs as strings. Never use rounded display times to break ties."
+}

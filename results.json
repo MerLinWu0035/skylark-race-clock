@@ -1,0 +1,103 @@
+{
+  "podium": {
+    "verified": {
+      "ok": true,
+      "version": "knolo-receipt-bundle-v1",
+      "type": "openclaw-knolo-query-v1",
+      "receiptId": "qr_6919b35daca940d085edb21c",
+      "byteSha256": "20c7071f7337f7f4c8d818a5c798f61b1f2e2142f434b4c0163e4803168aba4b",
+      "stateRoot": "sha256-aa2a41d2b58a0f32b476032bd1ef645761e449371722919a04e527ab22f486d1",
+      "principal": "box:reader",
+      "redactedCaller": false,
+      "integrity": "record-and-replay",
+      "decision": "allow"
+    },
+    "cited": {
+      "version": "knolo-verified-answer-v1",
+      "bundleSha256": "sha256-744d494ed561226931ab1a9d67211b09e452fbd597cab40e6ad54ccfac8593e3",
+      "pack": {
+        "byteSha256": "20c7071f7337f7f4c8d818a5c798f61b1f2e2142f434b4c0163e4803168aba4b",
+        "stateRoot": "sha256-aa2a41d2b58a0f32b476032bd1ef645761e449371722919a04e527ab22f486d1"
+      }
+    },
+    "objectId": "sha256-f3649a8f9b95d1e0b7fa3e0e324a62b72176bc1c7f1760fb6581fea351085b5b",
+    "mode": "GUN",
+    "result": {
+      "places": [
+        {
+          "bib": "022",
+          "ms": 599999,
+          "place": 1
+        },
+        {
+          "bib": "007",
+          "ms": 600000,
+          "place": 2
+        },
+        {
+          "bib": "014",
+          "ms": 600001,
+          "place": 3
+        },
+        {
+          "bib": "035",
+          "ms": 604001,
+          "place": 4
+        }
+      ],
+      "hold": [],
+      "dnf": [
+        "046"
+      ]
+    }
+  },
+  "pace": {
+    "verified": {
+      "ok": true,
+      "version": "knolo-receipt-bundle-v1",
+      "type": "openclaw-knolo-query-v1",
+      "receiptId": "qr_766939ab09d74ababa0b80cf",
+      "byteSha256": "20c7071f7337f7f4c8d818a5c798f61b1f2e2142f434b4c0163e4803168aba4b",
+      "stateRoot": "sha256-aa2a41d2b58a0f32b476032bd1ef645761e449371722919a04e527ab22f486d1",
+      "principal": "box:reader",
+      "redactedCaller": false,
+      "integrity": "record-and-replay",
+      "decision": "allow"
+    },
+    "cited": {
+      "version": "knolo-verified-answer-v1",
+      "bundleSha256": "sha256-9333e1076dc65eb102a325755780076faab1af9b0e700383f24744b449657074",
+      "pack": {
+        "byteSha256": "20c7071f7337f7f4c8d818a5c798f61b1f2e2142f434b4c0163e4803168aba4b",
+        "stateRoot": "sha256-aa2a41d2b58a0f32b476032bd1ef645761e449371722919a04e527ab22f486d1"
+      }
+    },
+    "objectId": "sha256-cdb1f452231973ab2ff2756b4b84021e2abb34a1b4989863ff792bda764c21bc",
+    "mode": "NET",
+    "result": {
+      "places": [
+        {
+          "bib": "014",
+          "ms": 595001,
+          "place": 1
+        },
+        {
+          "bib": "035",
+          "ms": 595001,
+          "place": 1
+        },
+        {
+          "bib": "007",
+          "ms": 600000,
+          "place": 3
+        }
+      ],
+      "hold": [
+        "022"
+      ],
+      "dnf": [
+        "046"
+      ]
+    }
+  }
+}

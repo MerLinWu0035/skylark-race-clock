@@ -1,0 +1,19 @@
+{
+  "name": "race-clock",
+  "private": true,
+  "type": "module",
+  "version": "1.0.0",
+  "license": "Apache-2.0",
+  "scripts": {
+    "test": "node --test clock.test.mjs && node replay.mjs",
+    "build": "node replay.mjs --build"
+  },
+  "dependencies": {
+    "@knolo/box": "0.1.2",
+    "@knolo/cli": "6.2.11",
+    "@knolo/core": "6.2.4",
+    "@knolo/exchange": "0.1.1",
+    "@knolo/mcp": "0.2.4",
+    "@knolo/tools": "0.2.2"
+  }
+}

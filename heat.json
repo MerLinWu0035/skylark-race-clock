@@ -1,0 +1,7 @@
+[
+  {"bib":"007","start":0,"finish":600000},
+  {"bib":"014","start":5000,"finish":600001},
+  {"bib":"022","start":null,"finish":599999},
+  {"bib":"035","start":9000,"finish":604001},
+  {"bib":"046","start":7000,"finish":null}
+]
