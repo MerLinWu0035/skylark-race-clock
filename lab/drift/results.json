@@ -1,0 +1,103 @@
+{
+  "prior": {
+    "pin": {
+      "sha256": "cdf31dc1038389895282b1928a6092d8d398fdc6bb5daafe8ff61ad316de54ec",
+      "stateRoot": "sha256-3d7a495d6417a86d61686057c8dc42b717a969543f491d8e43bf5d8a3a04a799"
+    },
+    "target": "sha256-7068defba808e79e66e29c90110c86a76883c43d90671be5f6f57c4d527da763"
+  },
+  "result": {
+    "status": "repair",
+    "size": 2,
+    "fixes": [
+      "Atlas poster pickup north tuesday"
+    ],
+    "trials": [
+      {
+        "query": "Atlas poster pickup",
+        "exact": [
+          "sha256-3be684d67d5358337856a5e5cc4b30324a20ca775514a50ac8037aeae43f073b",
+          "sha256-3e7d426305060cb41143cc0653b9bcf5bce2c2a20589205c9936c81fa830954a",
+          "sha256-7068defba808e79e66e29c90110c86a76883c43d90671be5f6f57c4d527da763",
+          "sha256-7820ebddc43391fc05fd9bab9cc6fc1ca36e35f7461ecfa1839927727f4d5ccf"
+        ],
+        "partial": 0,
+        "accepted": false
+      },
+      {
+        "query": "Atlas poster pickup north",
+        "exact": [
+          "sha256-3be684d67d5358337856a5e5cc4b30324a20ca775514a50ac8037aeae43f073b",
+          "sha256-7068defba808e79e66e29c90110c86a76883c43d90671be5f6f57c4d527da763"
+        ],
+        "partial": 0,
+        "accepted": false
+      },
+      {
+        "query": "Atlas poster pickup tuesday",
+        "exact": [
+          "sha256-3e7d426305060cb41143cc0653b9bcf5bce2c2a20589205c9936c81fa830954a",
+          "sha256-7068defba808e79e66e29c90110c86a76883c43d90671be5f6f57c4d527da763"
+        ],
+        "partial": 0,
+        "accepted": false
+      },
+      {
+        "query": "Atlas poster pickup north tuesday",
+        "exact": [
+          "sha256-7068defba808e79e66e29c90110c86a76883c43d90671be5f6f57c4d527da763"
+        ],
+        "partial": 0,
+        "accepted": true
+      }
+    ]
+  },
+  "evidence": {
+    "broad": {
+      "query": "Atlas poster pickup",
+      "verified": {
+        "ok": true,
+        "version": "knolo-receipt-bundle-v1",
+        "type": "openclaw-knolo-query-v1",
+        "receiptId": "qr_ae29a527b3cd47d0a1909e48",
+        "byteSha256": "7e99460439d7e9dd0cf0e8aaaab4bf29f92704afc93e55ee632215fcdfacd618",
+        "stateRoot": "sha256-1069b7a4b01d622fadd13eaeb6bd699f32e9917d506671e1110c7adbc6de9686",
+        "principal": "box:reader",
+        "redactedCaller": false,
+        "integrity": "record-and-replay",
+        "decision": "allow"
+      },
+      "cited": {
+        "version": "knolo-verified-answer-v1",
+        "bundleSha256": "sha256-e94e679e2dcb7a44f44a52eeba2e71b9459520a074fce616c83d920f0aa76809",
+        "pack": {
+          "byteSha256": "7e99460439d7e9dd0cf0e8aaaab4bf29f92704afc93e55ee632215fcdfacd618",
+          "stateRoot": "sha256-1069b7a4b01d622fadd13eaeb6bd699f32e9917d506671e1110c7adbc6de9686"
+        }
+      }
+    },
+    "fixed": {
+      "query": "Atlas poster pickup north tuesday",
+      "verified": {
+        "ok": true,
+        "version": "knolo-receipt-bundle-v1",
+        "type": "openclaw-knolo-query-v1",
+        "receiptId": "qr_274d2e28e8fb46618f32ad99",
+        "byteSha256": "7e99460439d7e9dd0cf0e8aaaab4bf29f92704afc93e55ee632215fcdfacd618",
+        "stateRoot": "sha256-1069b7a4b01d622fadd13eaeb6bd699f32e9917d506671e1110c7adbc6de9686",
+        "principal": "box:reader",
+        "redactedCaller": false,
+        "integrity": "record-and-replay",
+        "decision": "allow"
+      },
+      "cited": {
+        "version": "knolo-verified-answer-v1",
+        "bundleSha256": "sha256-e532f691db82d94149c22e272cd0c74742e609ba1ebc7b1c4697b71be1837d62",
+        "pack": {
+          "byteSha256": "7e99460439d7e9dd0cf0e8aaaab4bf29f92704afc93e55ee632215fcdfacd618",
+          "stateRoot": "sha256-1069b7a4b01d622fadd13eaeb6bd699f32e9917d506671e1110c7adbc6de9686"
+        }
+      }
+    }
+  }
+}

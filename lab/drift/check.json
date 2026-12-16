@@ -1,0 +1,9 @@
+{
+  "query": "Orchid print returns",
+  "terms": ["small", "monday"],
+  "original": "Orchid print returns. Small format. Monday goes in the paper tray.",
+  "additions": [
+    "Orchid print returns. Large format. Monday goes on the back shelf.",
+    "Orchid print returns. Small format. Saturday goes in a tube."
+  ]
+}

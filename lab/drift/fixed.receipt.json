@@ -1,0 +1,115 @@
+{
+  "version": "knolo-receipt-bundle-v1",
+  "type": "openclaw-knolo-query-v1",
+  "pack": {
+    "byteSha256": "7e99460439d7e9dd0cf0e8aaaab4bf29f92704afc93e55ee632215fcdfacd618",
+    "stateRoot": "sha256-1069b7a4b01d622fadd13eaeb6bd699f32e9917d506671e1110c7adbc6de9686"
+  },
+  "principal": "box:reader",
+  "policy": {
+    "version": 1,
+    "default": "deny",
+    "rules": [
+      {
+        "effect": "allow",
+        "action": "query",
+        "principal": "box:reader",
+        "kind": "chunk"
+      },
+      {
+        "effect": "allow",
+        "action": "read",
+        "principal": "box:reader",
+        "kind": "chunk"
+      }
+    ]
+  },
+  "redacted": null,
+  "receipt": {
+    "version": "openclaw-knolo-query-v1",
+    "receiptId": "qr_274d2e28e8fb46618f32ad99",
+    "createdAt": "2026-12-16T13:24:19.109Z",
+    "imageId": "skills",
+    "byteSha256": "7e99460439d7e9dd0cf0e8aaaab4bf29f92704afc93e55ee632215fcdfacd618",
+    "stateRoot": "sha256-1069b7a4b01d622fadd13eaeb6bd699f32e9917d506671e1110c7adbc6de9686",
+    "caller": {
+      "agentId": "reader",
+      "sessionId": "pack-lab"
+    },
+    "query": "Atlas poster pickup north tuesday",
+    "match": "all",
+    "hitCount": 1,
+    "durationMs": 31,
+    "queryResult": {
+      "version": 1,
+      "stateRoot": "sha256-1069b7a4b01d622fadd13eaeb6bd699f32e9917d506671e1110c7adbc6de9686",
+      "plan": {
+        "version": 1,
+        "source": "knowledge-image-v5",
+        "kind": "chunk",
+        "filters": [],
+        "search": null,
+        "limit": 8,
+        "textQuery": {
+          "mode": "all",
+          "terms": [
+            {
+              "text": "atlas",
+              "phrase": false
+            },
+            {
+              "text": "poster",
+              "phrase": false
+            },
+            {
+              "text": "pickup",
+              "phrase": false
+            },
+            {
+              "text": "north",
+              "phrase": false
+            },
+            {
+              "text": "tuesday",
+              "phrase": false
+            }
+          ],
+          "rank": "relevance"
+        }
+      },
+      "planRoot": "sha256-cb7b60f38807d01c4cfc21d2c582090b531c5c3a4da107a8e806250e26bdc387",
+      "hits": [
+        {
+          "objectId": "sha256-7068defba808e79e66e29c90110c86a76883c43d90671be5f6f57c4d527da763",
+          "kind": "chunk"
+        }
+      ],
+      "resultRoot": "sha256-02b83706ded622fe3ce6462964f90dbe6aa5303bfb0c2198dfe0234a2e3e72ee"
+    },
+    "authorization": {
+      "version": 1,
+      "stateRoot": "sha256-1069b7a4b01d622fadd13eaeb6bd699f32e9917d506671e1110c7adbc6de9686",
+      "policyRoot": "sha256-f8a22a5f1cc3700af15056343ba8372c80927fe5c618bd69a9ffeb46608df336",
+      "planRoot": "sha256-cb7b60f38807d01c4cfc21d2c582090b531c5c3a4da107a8e806250e26bdc387",
+      "principal": "box:reader",
+      "action": "query",
+      "decision": "allow",
+      "allowedHits": [
+        {
+          "objectId": "sha256-7068defba808e79e66e29c90110c86a76883c43d90671be5f6f57c4d527da763",
+          "kind": "chunk"
+        }
+      ],
+      "deniedHits": [],
+      "authorizationRoot": "sha256-e4cb19509ccd600ff801c9fa43300cf9a06352642c2bf0b236f3498a957e9aa8"
+    },
+    "returned": [
+      {
+        "objectId": "sha256-7068defba808e79e66e29c90110c86a76883c43d90671be5f6f57c4d527da763",
+        "start": 0,
+        "end": 192
+      }
+    ],
+    "recordDigest": "sha256-7384dcee4da9d0cc7c2285b2ac69f1894627c71d880bc5985089ff67d94c4fc3"
+  }
+}
