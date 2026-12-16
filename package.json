@@ -5,8 +5,9 @@
   "version": "1.0.0",
   "license": "Apache-2.0",
   "scripts": {
-    "test": "node --test clock.test.mjs && node replay.mjs",
-    "build": "node replay.mjs --build"
+    "test": "node --test clock.test.mjs lab/drift/repair.test.mjs lab/drift/check.test.mjs lab/cues/plan.test.mjs && node replay.mjs && node lab/replay.mjs drift && node lab/replay.mjs cues",
+    "build": "node replay.mjs --build",
+    "build:lab": "node lab/replay.mjs drift --build && node lab/replay.mjs cues --build"
   },
   "dependencies": {
     "@knolo/box": "0.1.2",

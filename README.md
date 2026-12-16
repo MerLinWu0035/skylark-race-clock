@@ -1,4 +1,18 @@
-# Two clocks, one race
+# Three decisions after retrieval
+
+Three independent [Knolo challenge](https://github.com/HiveForensics-AI/knolo-core/issues/294) examples use real local MCP calls. Each has an Apache-2.0 image, source notes, a digest and state root, two receipt bundles and published verify/cite output.
+
+| Question | Run after `npm ci --ignore-scripts --no-audit --no-fund` |
+| --- | --- |
+| [How can a saved query survive new cards?](lab/drift/) | `node lab/replay.mjs drift` |
+| [Which question resolves the most uncertainty in a run sheet?](lab/cues/) | `node lab/replay.mjs cues --try` |
+| [Which clock decides an award?](#two-clocks-one-race) | `node replay.mjs` |
+
+Run `npm test` on Node 24 for all three. To regenerate both new packs use `npm run build:lab`. Each build writes a separate `rebuilt/` directory. The originals stay untouched. Fresh receipt IDs, times and bundle hashes can vary.
+
+The [shared runner](lab/replay.mjs) uses Knolo's [local mount](https://github.com/HiveForensics-AI/knolo-core/blob/main/docs/guides/pack-share-mount.md), [receipt bundle](https://github.com/HiveForensics-AI/knolo-core/blob/main/docs/guides/receipt-bundle.md) and [verified answer](https://github.com/HiveForensics-AI/knolo-core/blob/main/docs/guides/verified-answer.md) workflows. It verifies both the shipped and fresh receipts, then compares the query, image, result root and returned IDs. No hosted service or model is needed for replay.
+
+## Two clocks, one race
 
 **Who won?** Bib 022 crossed first. Bibs 014 and 035 tied for the fastest measured run. Both answers use the same five fictional athletes and the same Knolo image. Both queries have valid receipts. Swap the receipts and a referee could give out the wrong award.
 
@@ -23,7 +37,7 @@ npm ci --ignore-scripts --no-audit --no-fund
 npm test
 ```
 
-Expected output after the five scoring and rule tests
+Expected race output from `node replay.mjs`
 
 ```text
 podium GUN first 022 hold none
