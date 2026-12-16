@@ -1,0 +1,4 @@
+{
+  "lighting": "Marigold cues lighting. The opening wash leads into the dance. Keep the bow before the blackout. The poem must follow the opening wash.\nCUES {\"show\":\"Marigold\",\"crew\":\"lighting\",\"roster\":[\"open\",\"dance\",\"bow\",\"poem\",\"credit\",\"close\"],\"before\":[[\"open\",\"dance\"],[\"dance\",\"bow\"],[\"bow\",\"close\"],[\"open\",\"poem\"]]}",
+  "sound": "Marigold cues sound. Play the poem before the spoken credit. Finish that credit before the blackout.\nCUES {\"show\":\"Marigold\",\"crew\":\"sound\",\"roster\":[\"bow\",\"close\",\"credit\",\"dance\",\"open\",\"poem\"],\"before\":[[\"poem\",\"credit\"],[\"credit\",\"close\"]]}"
+}
